@@ -1,0 +1,10 @@
+[project]
+name = "blog-writer-agent"
+version = "1.0.0"
+description = "Multi-agent technical blog writer built with LangGraph and Groq."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
